@@ -1,0 +1,10 @@
+{
+  "name": "Authorized WhatsApp Numbers",
+  "version": "1.0.0",
+  "lastUpdate": "2024-03-18",
+  "description": "Daftar nomor yang diizinkan mengakses bot",
+  "total": 5,
+  "data": [
+    "6283142384385"
+  ]
+}
